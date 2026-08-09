@@ -1,0 +1,21 @@
+clients_ID,Gender,Age,Driving_License,Region_Code,Previously_Insured,Vehicle_Age,Vehicle_Damage,Policy_Sales_Channel,Vintage,Annual_Premium
+225453,Female,23,1,30,1,< 1 Year,No,152,110,30950.0
+229672,Male,49,1,30,0,1-2 Year,Yes,124,78,37746.0
+37206,Male,22,1,36,0,< 1 Year,Yes,152,253,47359.0
+36993,Female,26,1,36,1,< 1 Year,No,152,143,31489.0
+362534,Male,59,1,8,0,1-2 Year,Yes,124,247,33927.0
+87026,Female,78,1,41,1,1-2 Year,No,124,39,28636.0
+257100,Male,56,1,28,1,1-2 Year,No,26,94,36523.0
+359609,Male,38,1,23,0,1-2 Year,Yes,26,198,27613.0
+370997,Female,31,1,50,1,< 1 Year,No,152,126,31068.0
+103452,Male,31,1,26,0,< 1 Year,Yes,160,54,26589.0
+261771,Female,50,1,8,0,1-2 Year,No,124,173,46604.0
+147150,Male,67,0,28,0,1-2 Year,Yes,124,214,40648.0
+113406,Female,42,1,41,0,1-2 Year,No,26,201,32124.0
+139563,Male,80,1,50,0,1-2 Year,Yes,8,253,35762.0
+342944,Male,23,1,29,1,< 1 Year,No,152,272,31752.0
+276568,Female,23,1,36,0,< 1 Year,Yes,152,248,27166.0
+287090,Male,33,1,26,0,< 1 Year,Yes,152,272,29929.0
+323453,Female,20,1,5,0,< 1 Year,Yes,160,185,24087.0
+281498,Female,34,1,38,1,1-2 Year,No,26,88,2630.0
+275944,Male,28,1,8,1,< 1 Year,No,152,151,31212.0
